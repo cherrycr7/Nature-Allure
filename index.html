@@ -1,13 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <link rel="icon" type="image/jpeg" href="favicon.jpeg">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nature & Allure Kenya | Hair Care, Skincare & Beauty Products</title>
-
-<meta name="description" content="Shop AGOR beauty products in Kenya, including hair care, skincare, body care, makeup and beauty services. Discover Nature & Allure and order conveniently via WhatsApp.">
+<meta name="description" content="Shop AGOR beauty products in Kenya, including hair care, skincare, body care, makeup and beauty services.">
 <link rel="icon" href="./nature-favicon.jpeg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -162,14 +159,12 @@ footer p{margin-top:10px}
 .cart-empty h3{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:10px}
 .cart-empty p{font-size:12px;color:var(--muted);line-height:1.8}
 .price-note{text-align:center;font-size:11px;color:#777;margin-top:15px}
-
 @media(max-width:950px){
 .product-grid{grid-template-columns:repeat(3,1fr)}
 .categories{grid-template-columns:repeat(2,1fr)}
 .navlinks{gap:12px}
 .nav{gap:12px}
 }
-
 @media(max-width:650px){
 .product-modal{padding:12px}
 .product-modal-dialog{grid-template-columns:1fr;max-height:calc(100vh - 24px)}
@@ -217,11 +212,9 @@ section{padding:60px 16px}
 }
 </style>
 </head>
-
 <body>
 
 <div class="topbar">NATURE & ALLURE · BEAUTY · CARE · ELEGANCE</div>
-
 <header>
 <nav class="nav">
 <a href="#home" class="logo">
@@ -244,7 +237,6 @@ section{padding:60px 16px}
 </header>
 
 <main>
-
 <section class="hero" id="home">
 <div class="hero-inner">
 <div class="eyebrow">Welcome to Nature & Allure</div>
@@ -368,7 +360,6 @@ section{padding:60px 16px}
 </div>
 
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
-
 <aside class="cart-panel" id="cart-panel" aria-label="Shopping bag" role="dialog">
 <div class="cart-head">
 <h2>Your Shopping Bag</h2>
@@ -378,24 +369,22 @@ section{padding:60px 16px}
 <div class="cart-summary">
 <div class="cart-total" id="cart-total"></div>
 <p>Product prices are listed in KSh. Delivery charges will be confirmed through WhatsApp before payment.</p>
-<button class="btn" onclick="checkout()">Send order on WhatsApp →</button>
+<button class="btn" onclick="checkout()">Proceed to WhatsApp order →</button>
 <button class="cart-clear" onclick="clearCart()">Clear shopping bag</button>
-<button class="btn btn-outline" style="width:100%;margin-top:10px" onclick="closeCart()">Continue shopping</button>
 </div>
 </aside>
 
 <section class="about" id="about">
 <div class="section-inner about-grid">
 <div class="about-image">
-<img loading="lazy" src="allureback.jpeg" alt="Beauty and personal care products">
+<img src="allureback.jpeg" alt="Nature and Allure beauty products">
 </div>
 <div class="about-copy">
-<div class="eyebrow">Our philosophy</div>
-<h2>Nature's Care.<br>Your Beauty.</h2>
-<p>Nature & Allure brings together beauty, care and elegance. Discover hair, face and body care essentials from our selected AGOR product catalogue.</p>
-<p><strong>Our Core Values</strong><br>AGOR states that its products are made with organic ingredients sourced ethically from East Africa and West Africa, and manufactured in the UK under GMP safety standards.</p>
-<p>We want to help you find products that fit your routine. Contact our team for product details, availability, pricing and delivery arrangements in Kenya.</p>
-<a href="#shop" class="btn">Discover the collection</a>
+<div class="eyebrow">Our story</div>
+<h2>Beauty Inspired by Nature.</h2>
+<p>Nature & Allure brings together beauty, personal care and elegance. We offer a selection of AGOR hair, face and body care products to support your everyday beauty routine.</p>
+<p>Our aim is to make discovering and ordering your favourite beauty essentials simple and convenient.</p>
+<a href="#shop" class="btn">Explore products</a>
 </div>
 </div>
 </section>
@@ -468,29 +457,23 @@ section{padding:60px 16px}
 </div>
 </div>
 </section>
-
 </main>
 
 <a class="whatsapp" href="https://wa.me/254737874341?text=Hello%20Nature%20%26%20Allure%2C%20I%20need%20some%20information." target="_blank" rel="noopener">WhatsApp Us ↗️</a>
-
 <footer>
 <div class="logo" style="justify-content:center">
 <img src="agor-logo.jpeg" alt="Nature & Allure logo">
 <span class="logo-text">NATURE & ALLURE<small>BEAUTY · CARE · ELEGANCE</small></span>
 </div>
 <p>Natural Beauty. Elegantly You.</p>
-<p>©️ <span id="year"></span> Nature & Allure. All rights reserved.</p>
+<p>© <span id="year"></span> Nature & Allure. All rights reserved.</p>
 </footer>
 
 <script>
 "use strict";
-
 const WHATSAPP_NUMBER = "254737874341";
 
 const products = [
-
-/* PRODUCTS 1–24 */
-
 {name:"Agor 100% Organic Hair Oil (250ml)",cat:"Hair Care",desc:"Organic hair oil for your hair care routine.",price:2500,image:"agorhairoil.jpeg"},
 {name:"Agor Organic Hair Shampoo (500ml)",cat:"Hair Care",desc:"Hair cleansing essential.",price:2922,image:"organicshampoo.jpeg"},
 {name:"Agor Organic Hair Conditioner (500ml)",cat:"Hair Care",desc:"Conditioning care for your hair.",price:2922,image:"organicconditioner.jpeg"},
@@ -515,9 +498,6 @@ const products = [
 {name:"Agor Luxury Fragrance",cat:"Body Care",desc:"Luxury fragrance.",price:2700,image:"luxuryfragrance.jpeg"},
 {name:"Agor Indian Hemp & Clove Hair",cat:"Combo Deals",desc:"Hair care product.",price:2833,image:"indianhempclovehair.jpeg"},
 {name:"Agor Lavender Soft Exfoliating Feet Mask",cat:"Combo Deals",desc:"Feet care product, 7 pairs.",price:2300,image:"feetmask.jpeg"},
-
-/* PRODUCTS 25–35 */
-
 {name:"Agor Black Castor Oil Mousse",cat:"Hair Care",desc:"Hair care product.",price:2406,image:"castoroilmousse.jpeg",active:true},
 {name:"Agor Organic Lavender Oil",cat:"Hair Care",desc:"Hair and body care oil.",price:2500,image:"agorlavenderoil.jpeg",active:true},
 {name:"Agor Organic Sweet Almond Oil",cat:"Body Care",desc:"Hair and body care treatment.",price:2400,image:"sweetalmondoil.jpeg",active:true},
@@ -529,559 +509,344 @@ const products = [
 {name:"Agor Organic Argan Oil (250ml)",cat:"Hair Care",desc:"Hair and body care oil.",price:2500,image:"arganoil.jpeg",active:true},
 {name:"Agor Organic Avocado Oil",cat:"Hair Care",desc:"Hair and body care oil.",price:2400,image:"avocadooil.jpeg",active:true},
 {name:"Agor Organic Hair Oil & Gaba Hair Food (300ml)",cat:"Hair Care",desc:"Hair treatment.",price:2450,image:"hairoilgaba.jpeg",active:true},
-
-/* PRODUCTS 36–40 */
-
 {name:"Agor Organic Extra Virgin Olive Oil (250ML)",cat:"Hair Care",desc:"Hair and body treatment",price:2450,image:"extravirginoil.jpeg",active:true},
 {name:"Agor Pure Organic Aloe Vera Gel (300ml)",cat:"Skin Care",desc:"Body, face and skin treatment.",price:2714,image:"aloeveraagor.jpeg",active:true},
 {name:"Agor Organic Sesame Seed Oil (250ml)",cat:"Hair Care",desc:"Hair and body treatment.",price:2400,image:"sesameseedoil.jpeg",active:true},
 {name:"Agor Organic Avocado Oil Hair Food (300ml)",cat:"Hair Care",desc:"Hair treatment.",price:2200,image:"organicavocadooil.jpeg",active:true},
 {name:"Agor Organic Virgin Coconut Oil Hair Food (300g)",cat:"Hair Care",desc:"Hair treatment.",price:2000,image:"coconutoil.jpeg",active:true},
-
-/* NEW PRODUCT SLOTS 41–44
-   Edit these details when adding your new products.
-   Change active:false to active:true to display each product. */
-
-{name:"Agor All Day Glow Eye Cream (50ml)",cat:"Eye cream ",desc:"hydrates,brightens and reduce puffiness.",price:2500,image:"eyecream50.jpeg",active:true},
-
+{name:"Agor All Day Glow Eye Cream (50ml)",cat:"eye cream",desc:"hydrates,brightens and reduce puffiness.",price:2500,image:"eyecream50.jpeg",active:true},
 {name:"Agor Watermelon Brightening Glow Toner (50ml)",cat:"facial product",desc:"designed to refresh and add luminosity to the skin.",price:3200,image:"watermelon50.jpeg",active:true},
+{name:"Agor Vitamin C Glow Enzyme Scrub (50ml)",cat:"face and neck",desc:"designed to buff away dead skin cell and brighten the complexion.",price:3000,image:"glowenzyme50.jpeg",active:true},
+{name:"Agor Organic Twist Defining Butter(430g)",cat:"hair product",desc:"reduce knots instantly hydrates and mosturizes hair.",price:2697,image:"twistbutter.jpeg",active:true},
 
-{name:"Agor Vitamin C Glow Enzyme Scrub (50ml)",cat:"face and neck ",desc:"designed to buff away dead skin cell and brighten the complexion.",price:3000,image:"glowenzyme50.jpeg",active:true},
-
-{name:"Agor Organic Twist Defining Butter(430g)",cat:"hair product",desc:"reduce knots instantly hydrates and mosturizes hair.",price:2697,image:"twistbutter.jpeg",active:true}
-
+/* NEW PRODUCT SLOTS 45–54 */
+{name:"Derma Roller",cat:"skin Care",desc:"Microneedling Roller,used for skin care and scalp treatment.",price:1500,image:"Ahu.jpeg",active:true},
+{name:"Ahu Red onion & rosemary Hair Treatment spray ",cat:"Hair Care",desc:"Hair healing spray,intensive natural hair nourishment.",price:2600,image:"ahuhairtreatmentspray.jpeg",active:true},
+{name:"Ahu Red onion & rosemary Hair oil",cat:"Hair Care",desc:"For rapid hair growth,anti hairloss spray.",price:2600,image:"hairgrowthredonion.jpeg",active:true},
+{name:"Ahu Red onion & rosemary Hair Shampoo",cat:"Hair Care",desc:"prevents baldness,dandruffs and makes your hair strong.",price:2700,image:"ahuhairshampoo.jpeg",active:true},
+{name:"Ahu Red onion & rosemary Hair Conditioner",cat:"hair Care",desc:"soften,strengthen & restore shine.reduces hairfall & accelerates hairgrowth.",price:2700,image:"ahuhairconditioner.jpeg",active:true},
+{name:"Ahu Red onion & rosemary Hair Mask",cat:"Hair Care",desc:"repair brittle damaged hair fast,prevent hair thinning & add luster.",price:2700,image:"ahuhairmask.jpeg",active:true},
+{name:"Ahu Scalp Massager & Shampoo brush",cat:"Hair Care",desc:"designed to massage your scalp,help clean your roots and improve your hair care routine.",price:800,image:"ahuscrub.jpeg",active:true},
+{name:"Ahu Natural Instant Black Hair Dye Shampoo",cat:"Hair Care",desc:"long lasting black shampoo dye get rid of grey hair fast,repair & strengthen hair.",price:2922,image:"ahuinstantdieshampoo.jpeg",active:true},
+{name:"Ahu Red onion & rosemary",cat:"Body Care",desc:"Product description.",price:0,image:"product53.jpeg",active:false},
+{name:"New Product 54",cat:"Combo Deals",desc:"Product description.",price:0,image:"product54.jpeg",active:false}
 ];
 
-/* PRICE FUNCTIONS */
+function priceKES(product){return Number(product.price||0)}
+function formatKES(amount){return "KSh "+amount.toLocaleString("en-KE")}
 
-function priceKES(product){
-return Number(product.price || 0);
-}
-
-function formatKES(amount){
-return "KSh " + amount.toLocaleString("en-KE");
-}
-
-/* WEBSITE STATE */
-
-let selectedCategory = "All";
-let cart = [];
-let activeProductIndex = null;
-let productModalQuantity = 1;
-
-/* LOAD SAVED CART */
+let selectedCategory="All";
+let cart=[];
+let activeProductIndex=null;
+let productModalQuantity=1;
 
 try{
-const saved = JSON.parse(localStorage.getItem("agorKenyaCart") || "[]");
-
+const saved=JSON.parse(localStorage.getItem("agorKenyaCart")||"[]");
 if(Array.isArray(saved)){
-cart = saved.filter(item =>
-Number.isInteger(item.index) &&
-item.index >= 0 &&
-item.index < products.length &&
-products[item.index].active !== false &&
-Number.isInteger(item.qty) &&
-item.qty > 0 &&
-item.qty <= 999
-);
+cart=saved.filter(item=>Number.isInteger(item.index)&&item.index>=0&&item.index<products.length&&products[item.index].active!==false&&Number.isInteger(item.qty)&&item.qty>0&&item.qty<=999);
 }
-}catch(error){
-cart = [];
-}
+}catch(error){cart=[]}
 
-/* PRODUCT IMAGE */
-
-function getProductImage(product){
-return product.image || "";
-}
-
-/* DISPLAY PRODUCTS */
+function getProductImage(product){return product.image||""}
 
 function renderProducts(){
-
-const grid = document.getElementById("product-grid");
-const searchInput = document.getElementById("search");
-const term = searchInput.value.trim().toLowerCase();
-
-const filtered = products.filter(product =>
-product.active !== false &&
-(selectedCategory === "All" || product.cat === selectedCategory) &&
-(
-product.name.toLowerCase().includes(term) ||
-product.desc.toLowerCase().includes(term)
-)
-);
-
-grid.innerHTML = "";
-
+const grid=document.getElementById("product-grid");
+const term=document.getElementById("search").value.trim().toLowerCase();
+const filtered=products.filter(product=>product.active!==false&&(selectedCategory==="All"||product.cat===selectedCategory)&&(product.name.toLowerCase().includes(term)||product.desc.toLowerCase().includes(term)));
+grid.innerHTML="";
 if(!filtered.length){
-grid.innerHTML = '<div class="empty">No products found. Try another search.</div>';
+grid.innerHTML='<div class="empty">No products found. Try another search.</div>';
 return;
 }
-
-filtered.forEach(product => {
-
-const index = products.indexOf(product);
-
-const card = document.createElement("article");
-card.className = "product-card";
-card.tabIndex = 0;
+filtered.forEach(product=>{
+const index=products.indexOf(product);
+const card=document.createElement("article");
+card.className="product-card";
+card.tabIndex=0;
 card.setAttribute("role","button");
-card.setAttribute("aria-label","View details for " + product.name);
-
-card.addEventListener("click",() => openProductModal(index));
-
-card.addEventListener("keydown",event => {
-if(event.target === card && (event.key === "Enter" || event.key === " ")){
+card.setAttribute("aria-label","View details for "+product.name);
+card.addEventListener("click",()=>openProductModal(index));
+card.addEventListener("keydown",event=>{
+if(event.target===card&&(event.key==="Enter"||event.key===" ")){
 event.preventDefault();
 openProductModal(index);
 }
 });
-
-const imageBox = document.createElement("div");
-imageBox.className = "product-image";
-
-const image = document.createElement("img");
-image.src = getProductImage(product);
-image.alt = product.name;
-image.loading = "lazy";
-
-image.onerror = function(){
-this.onerror = null;
-this.src = "https://placehold.co/700x700/f0eadc/18351f?text=" + encodeURIComponent(product.name);
+const imageBox=document.createElement("div");
+imageBox.className="product-image";
+const image=document.createElement("img");
+image.src=getProductImage(product);
+image.alt=product.name;
+image.loading="lazy";
+image.onerror=function(){
+this.onerror=null;
+this.src="https://placehold.co/700x700/f0eadc/18351f?text="+encodeURIComponent(product.name);
 };
-
 imageBox.appendChild(image);
-
-const info = document.createElement("div");
-info.className = "product-info";
-
-const category = document.createElement("div");
-category.className = "product-category";
-category.textContent = product.cat;
-
-const name = document.createElement("h3");
-name.textContent = product.name;
-
-const description = document.createElement("p");
-description.textContent = product.desc;
-
-const price = document.createElement("div");
-price.className = "product-price";
-price.textContent = formatKES(priceKES(product));
-
-const button = document.createElement("button");
-button.textContent = "Add to shopping bag";
-
-button.onclick = event => {
+const info=document.createElement("div");
+info.className="product-info";
+const category=document.createElement("div");
+category.className="product-category";
+category.textContent=product.cat;
+const name=document.createElement("h3");
+name.textContent=product.name;
+const description=document.createElement("p");
+description.textContent=product.desc;
+const price=document.createElement("div");
+price.className="product-price";
+price.textContent=formatKES(priceKES(product));
+const button=document.createElement("button");
+button.textContent="Add to shopping bag";
+button.onclick=event=>{
 event.stopPropagation();
 addToCart(index);
 };
-
 info.append(category,name,description,price,button);
 card.append(imageBox,info);
 grid.appendChild(card);
-
 });
-
 }
 
-/* PRODUCT DETAILS POPUP */
-
 function openProductModal(index){
-
-const product = products[index];
-if(!product || product.active === false)return;
-
-activeProductIndex = index;
-productModalQuantity = 1;
-
-const modal = document.getElementById("product-modal");
-const image = document.getElementById("product-modal-img");
-
-image.src = getProductImage(product);
-image.alt = product.name;
-
-image.onerror = function(){
-this.onerror = null;
-this.src = "https://placehold.co/900x900/f0eadc/18351f?text=" + encodeURIComponent(product.name);
+const product=products[index];
+if(!product||product.active===false)return;
+activeProductIndex=index;
+productModalQuantity=1;
+const modal=document.getElementById("product-modal");
+const image=document.getElementById("product-modal-img");
+image.src=getProductImage(product);
+image.alt=product.name;
+image.onerror=function(){
+this.onerror=null;
+this.src="https://placehold.co/900x900/f0eadc/18351f?text="+encodeURIComponent(product.name);
 };
-
-document.getElementById("product-modal-category").textContent = product.cat;
-document.getElementById("product-modal-title").textContent = product.name;
-document.getElementById("product-modal-price").textContent = formatKES(priceKES(product));
-document.getElementById("product-modal-description").textContent = product.desc;
-document.getElementById("product-modal-qty").textContent = productModalQuantity;
-
+document.getElementById("product-modal-category").textContent=product.cat;
+document.getElementById("product-modal-title").textContent=product.name;
+document.getElementById("product-modal-price").textContent=formatKES(priceKES(product));
+document.getElementById("product-modal-description").textContent=product.desc;
+document.getElementById("product-modal-qty").textContent=productModalQuantity;
 modal.classList.add("show");
 modal.setAttribute("aria-hidden","false");
-document.body.style.overflow = "hidden";
-
+document.body.style.overflow="hidden";
 }
 
 function closeProductModal(){
-
-const modal = document.getElementById("product-modal");
-
+const modal=document.getElementById("product-modal");
 modal.classList.remove("show");
 modal.setAttribute("aria-hidden","true");
-document.body.style.overflow = "";
-activeProductIndex = null;
-
+document.body.style.overflow="";
+activeProductIndex=null;
 }
 
 function handleProductModalBackdrop(event){
-if(event.target.id === "product-modal"){
-closeProductModal();
-}
+if(event.target.id==="product-modal")closeProductModal();
 }
 
 function changeProductModalQuantity(amount){
-
-productModalQuantity = Math.max(
-1,
-Math.min(999,productModalQuantity + amount)
-);
-
-document.getElementById("product-modal-qty").textContent = productModalQuantity;
-
+productModalQuantity=Math.max(1,Math.min(999,productModalQuantity+amount));
+document.getElementById("product-modal-qty").textContent=productModalQuantity;
 }
 
 function addModalProductToCart(){
-
-if(activeProductIndex === null)return;
-
-const existing = cart.find(item => item.index === activeProductIndex);
-
+if(activeProductIndex===null)return;
+const existing=cart.find(item=>item.index===activeProductIndex);
 if(existing){
-existing.qty = Math.min(999,existing.qty + productModalQuantity);
+existing.qty=Math.min(999,existing.qty+productModalQuantity);
 }else{
 cart.push({index:activeProductIndex,qty:productModalQuantity});
 }
-
 updateCart();
 closeProductModal();
 openCart();
-
 }
 
-/* CLOSE POPUPS WITH ESCAPE */
-
-document.addEventListener("keydown",event => {
-
-if(event.key === "Escape"){
+document.addEventListener("keydown",event=>{
+if(event.key==="Escape"){
 closeProductModal();
 closeCart();
 }
-
 });
-
-/* CATEGORY FILTERS */
 
 function setCategory(category){
-
-selectedCategory = category;
-
-document.querySelectorAll(".filter-btn").forEach(button => {
-button.classList.toggle(
-"active",
-button.textContent.trim() === category
-);
+selectedCategory=category;
+document.querySelectorAll(".filter-btn").forEach(button=>{
+button.classList.toggle("active",button.textContent.trim()===category);
 });
-
 renderProducts();
-
 }
 
 function focusSearch(){
-
 document.getElementById("search").focus();
 document.getElementById("shop").scrollIntoView({behavior:"smooth"});
-
 }
 
 function toggleMenu(){
-
 document.getElementById("navlinks").classList.toggle("show");
-
 }
-
-/* SHOPPING BAG */
 
 function saveCart(){
-
-try{
-localStorage.setItem("agorKenyaCart",JSON.stringify(cart));
-}catch(error){
-console.warn("Cart could not be saved.",error);
-}
-
+try{localStorage.setItem("agorKenyaCart",JSON.stringify(cart))}
+catch(error){console.warn("Cart could not be saved.",error)}
 }
 
 function addToCart(index){
-
-const product = products[index];
-
-if(!product || product.active === false)return;
-
-const existing = cart.find(item => item.index === index);
-
+const product=products[index];
+if(!product||product.active===false)return;
+const existing=cart.find(item=>item.index===index);
 if(existing){
-
-if(existing.qty >= 999){
+if(existing.qty>=999){
 alert("Maximum quantity reached.");
 return;
 }
-
 existing.qty++;
-
 }else{
-
 cart.push({index:index,qty:1});
-
 }
-
 updateCart();
 openCart();
-
 }
 
 function changeQuantity(index,amount){
-
-const item = cart.find(item => item.index === index);
-
+const item=cart.find(item=>item.index===index);
 if(!item)return;
-
-item.qty += amount;
-
-if(item.qty <= 0){
-cart = cart.filter(item => item.index !== index);
-}
-
+item.qty+=amount;
+if(item.qty<=0)cart=cart.filter(item=>item.index!==index);
 updateCart();
-
 }
 
 function removeFromCart(index){
-
-cart = cart.filter(item => item.index !== index);
+cart=cart.filter(item=>item.index!==index);
 updateCart();
-
 }
 
 function clearCart(){
-
 if(!cart.length)return;
-
 if(confirm("Clear all products from your shopping bag?")){
-cart = [];
+cart=[];
 updateCart();
 }
-
 }
-
-/* UPDATE SHOPPING BAG */
 
 function updateCart(){
-
 saveCart();
-
-const count = cart.reduce((sum,item) => sum + item.qty,0);
-
-document.getElementById("cart-count").textContent = count;
-
-const items = document.getElementById("cart-items");
-const total = document.getElementById("cart-total");
-
-items.innerHTML = "";
-
+const count=cart.reduce((sum,item)=>sum+item.qty,0);
+document.getElementById("cart-count").textContent=count;
+const items=document.getElementById("cart-items");
+const total=document.getElementById("cart-total");
+items.innerHTML="";
 if(!cart.length){
-
-items.innerHTML = '<div class="cart-empty"><h3>Your bag is empty</h3><p>Discover your favourite beauty essentials and add them to your shopping bag.</p></div>';
-
-total.textContent = "";
-
+items.innerHTML='<div class="cart-empty"><h3>Your bag is empty</h3><p>Discover your favourite beauty essentials and add them to your shopping bag.</p></div>';
+total.textContent="";
 return;
-
 }
-
-let subtotal = 0;
-
-cart.forEach(item => {
-
-const product = products[item.index];
-
+let subtotal=0;
+cart.forEach(item=>{
+const product=products[item.index];
 if(!product)return;
-
-const lineTotal = priceKES(product) * item.qty;
-subtotal += lineTotal;
-
-const row = document.createElement("div");
-row.className = "cart-item";
-
-const details = document.createElement("div");
-
-const name = document.createElement("div");
-name.className = "cart-product-name";
-name.textContent = product.name;
-
-const category = document.createElement("span");
-category.className = "cart-product-category";
-category.textContent = product.cat;
-
-const unitPrice = document.createElement("div");
-unitPrice.style.fontSize = "11px";
-unitPrice.style.marginTop = "7px";
-unitPrice.textContent = formatKES(priceKES(product)) + " each";
-
-const controls = document.createElement("div");
-controls.className = "quantity-controls";
-
-const minus = document.createElement("button");
-minus.type = "button";
-minus.textContent = "−";
+const lineTotal=priceKES(product)*item.qty;
+subtotal+=lineTotal;
+const row=document.createElement("div");
+row.className="cart-item";
+const details=document.createElement("div");
+const name=document.createElement("div");
+name.className="cart-product-name";
+name.textContent=product.name;
+const category=document.createElement("span");
+category.className="cart-product-category";
+category.textContent=product.cat;
+const unitPrice=document.createElement("div");
+unitPrice.style.fontSize="11px";
+unitPrice.style.marginTop="7px";
+unitPrice.textContent=formatKES(priceKES(product))+" each";
+const controls=document.createElement("div");
+controls.className="quantity-controls";
+const minus=document.createElement("button");
+minus.type="button";
+minus.textContent="−";
 minus.setAttribute("aria-label","Decrease quantity");
-minus.onclick = () => changeQuantity(item.index,-1);
-
-const quantity = document.createElement("span");
-quantity.textContent = item.qty;
-
-const plus = document.createElement("button");
-plus.type = "button";
-plus.textContent = "+";
+minus.onclick=()=>changeQuantity(item.index,-1);
+const quantity=document.createElement("span");
+quantity.textContent=item.qty;
+const plus=document.createElement("button");
+plus.type="button";
+plus.textContent="+";
 plus.setAttribute("aria-label","Increase quantity");
-plus.onclick = () => changeQuantity(item.index,1);
-
+plus.onclick=()=>changeQuantity(item.index,1);
 controls.append(minus,quantity,plus);
-
-const remove = document.createElement("button");
-remove.type = "button";
-remove.className = "cart-remove";
-remove.textContent = "Remove";
-remove.onclick = () => removeFromCart(item.index);
-
+const remove=document.createElement("button");
+remove.type="button";
+remove.className="cart-remove";
+remove.textContent="Remove";
+remove.onclick=()=>removeFromCart(item.index);
 details.append(name,category,unitPrice,controls,remove);
-
-const linePrice = document.createElement("strong");
-linePrice.style.fontSize = "12px";
-linePrice.textContent = formatKES(lineTotal);
-
+const linePrice=document.createElement("strong");
+linePrice.style.fontSize="12px";
+linePrice.textContent=formatKES(lineTotal);
 row.append(details,linePrice);
 items.appendChild(row);
-
 });
-
-total.textContent = "Order total: " + formatKES(subtotal);
-
+total.textContent="Order total: "+formatKES(subtotal);
 }
 
 function openCart(){
-
 document.getElementById("cart-panel").classList.add("open");
 document.getElementById("overlay").classList.add("show");
-
 }
 
 function closeCart(){
-
 document.getElementById("cart-panel").classList.remove("open");
 document.getElementById("overlay").classList.remove("show");
-
 }
 
-/* WHATSAPP CHECKOUT */
-
 function checkout(){
-
 if(!cart.length){
 alert("Your shopping bag is empty.");
 return;
 }
-
-const lines = cart.map(item => {
-
-const product = products[item.index];
-
-return "• " + product.name + " × " + item.qty +
-" — " + formatKES(priceKES(product) * item.qty);
-
+const lines=cart.map(item=>{
+const product=products[item.index];
+return "• "+product.name+" × "+item.qty+" — "+formatKES(priceKES(product)*item.qty);
 });
-
-const subtotal = cart.reduce(
-(sum,item) => sum + priceKES(products[item.index]) * item.qty,
-0
-);
-
-const message =
-"Hello Nature & Allure, I would like to place an order.\n\n" +
-lines.join("\n") +
-"\n\nOrder total: " + formatKES(subtotal) +
+const subtotal=cart.reduce((sum,item)=>sum+priceKES(products[item.index])*item.qty,0);
+const message="Hello Nature & Allure, I would like to place an order.\n\n"+
+lines.join("\n")+"\n\nOrder total: "+formatKES(subtotal)+
 "\n\nPlease confirm availability, delivery charges and payment instructions.";
-
-const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
-
-const newWindow = window.open(url,"_blank");
-
-if(!newWindow){
-window.location.href = url;
+const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+const newWindow=window.open(url,"_blank");
+if(!newWindow)window.location.href=url;
 }
-
-}
-
-/* SERVICE BOOKING */
 
 function bookService(service){
-
-document.getElementById("service-choice").value = service;
+document.getElementById("service-choice").value=service;
 document.getElementById("booking").scrollIntoView({behavior:"smooth"});
-
 }
 
 document.getElementById("booking-form").addEventListener("submit",function(event){
-
 event.preventDefault();
-
-const name = document.getElementById("customer-name").value.trim();
-const phone = document.getElementById("customer-phone").value.trim();
-const service = document.getElementById("service-choice").value;
-const date = document.getElementById("booking-date").value;
-const notes = document.getElementById("booking-notes").value.trim();
-
-const message =
-"Hello Nature & Allure, I would like to request a service.\n\n" +
-"Name: " + name +
-"\nPhone: " + phone +
-"\nService: " + service +
-"\nPreferred date: " + date +
-"\nAdditional information: " + (notes || "None") +
+const name=document.getElementById("customer-name").value.trim();
+const phone=document.getElementById("customer-phone").value.trim();
+const service=document.getElementById("service-choice").value;
+const date=document.getElementById("booking-date").value;
+const notes=document.getElementById("booking-notes").value.trim();
+const message="Hello Nature & Allure, I would like to request a service.\n\n"+
+"Name: "+name+"\nPhone: "+phone+"\nService: "+service+
+"\nPreferred date: "+date+"\nAdditional information: "+(notes||"None")+
 "\n\nPlease confirm availability and details.";
-
-const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
-
-const newWindow = window.open(url,"_blank");
-
-if(!newWindow){
-window.location.href = url;
-}
-
+const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+const newWindow=window.open(url,"_blank");
+if(!newWindow)window.location.href=url;
 });
 
-/* INITIALISE WEBSITE */
-
-const bookingDate = document.getElementById("booking-date");
-const today = new Date();
-
-bookingDate.min = [
+const bookingDate=document.getElementById("booking-date");
+const today=new Date();
+bookingDate.min=[
 today.getFullYear(),
 String(today.getMonth()+1).padStart(2,"0"),
 String(today.getDate()).padStart(2,"0")
 ].join("-");
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
+document.getElementById("year").textContent=new Date().getFullYear();
 renderProducts();
 updateCart();
-
 </script>
 </body>
 </html>
